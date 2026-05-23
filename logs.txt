@@ -1,0 +1,20 @@
+[2026-05-22 23:10:46] INFO: Cliente válido registrado
+[2026-05-22 23:10:46] ERROR CLIENTE: El nombre no puede estar vacío
+[2026-05-22 23:10:46] INFO: Servicio Sala creado correctamente
+[2026-05-22 23:10:46] ERROR SERVICIO: La tarifa base debe ser positiva
+[2026-05-22 23:10:46] INFO: Servicio asesoría creado
+[2026-05-22 23:10:46] INFO: Reserva realizada correctamente
+[2026-05-22 23:10:46] ERROR RESERVA: La cantidad debe ser mayor que cero
+[2026-05-22 23:10:46] ERROR CÁLCULO: Las horas deben ser mayores que cero
+[2026-05-22 23:10:46] INFO: Reserva cancelada
+[2026-05-22 23:10:46] ERROR ENCADENADO: Error de conversión numérica
+[2026-05-22 23:48:05] INFO: Cliente válido registrado
+[2026-05-22 23:48:05] ERROR CLIENTE: El nombre no puede estar vacío
+[2026-05-22 23:48:05] INFO: Servicio Sala creado correctamente
+[2026-05-22 23:48:05] ERROR SERVICIO: La tarifa base debe ser positiva
+[2026-05-22 23:48:05] INFO: Servicio asesoría creado
+[2026-05-22 23:48:05] INFO: Reserva realizada correctamente
+[2026-05-22 23:48:05] ERROR RESERVA: La cantidad debe ser mayor que cero
+[2026-05-22 23:48:05] ERROR CÁLCULO: Las horas deben ser mayores que cero
+[2026-05-22 23:48:05] INFO: Reserva cancelada
+[2026-05-22 23:48:05] ERROR ENCADENADO: Error de conversión numérica
